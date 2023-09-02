@@ -1,4 +1,4 @@
-The methodology below describes the steps that you should take in documenting your problems encountered when building. Follow the steps to keep track of the problem, opens you to to collaborative assistant.
+The methodology below describes the steps that you should take in documenting your problems encountered when building. Follow the steps to keep track and maintain clarity of the problem.
 
 01. Create a page for the problem and give a descriptive title related to the problem.
 
