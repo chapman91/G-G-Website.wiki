@@ -5,7 +5,9 @@ The methodology below describes the steps that you should take in documenting yo
 02. How to reproduce the problem. Provide clear and specific steps that someone can follow to observe and experience the same issue as you. 
 
 03. Provide relevant information about the context of your codebase:
-    -Where in the problem located include filename and location within the project
+
+    -Where in the problem located include filename 
+     and location within the project
 
     -Provide programming language, frameworks and libraries used
 
