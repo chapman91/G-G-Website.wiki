@@ -32,8 +32,8 @@ The methodology below describes the steps that you should take in documenting yo
 
 05. Use Code Blocks to reference what the code looks like
  
-06. Include Screenshots or Diagrams (if applicable)
-    Use if the problem is better understood with visual aid
+06. Include Screenshots or Diagrams (if applicable).
+    Use these if the problem is better understood with visual aid
 
 07. Review and edit for clarity, accuracy, and completeness 
 
