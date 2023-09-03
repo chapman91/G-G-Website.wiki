@@ -1,0 +1,65 @@
+### BACKGROUND INFORMATION:
+
+Netlify is a free static website hosting service that uses Let's Encrypt, that is a popular Certificate Authority (CA) that provides free SSL/TLS certificates. Let's Encrypt automatically provision and renew SSL certificates for custom domains.
+
+### PROBLEM DESCRIPTION: 
+
+The hosting website Netlify could not provision a SSL certificate for G&G website. The 'ssl certificate error' is seen in the server configuration, and website access. The error takes place in the build process on Netlify server. 
+
+### ENVIRONMENT AND VARIABLES:
+
+1. Hosted environment: Netlify 
+
+2. Hosting Plan: Free
+
+### ERROR MESSAGES AND LOGS:
+
+Error message: "We could not provision a Let’s Encrypt certificate for your custom domain."
+
+Category: Certificate Provisioning Error
+
+### TROUBLESHOOT:
+1. Check DNS 
+   - In your netlify server settings assign external registered custom domain to 
+      point to Netlify site
+
+   - Add the two entries to the Production domains. One entry for apex domain and the 
+     next for the www subdomain 
+
+   - Set www subdomain as your primary domain and gngpressurewash.com as your apex domain. This is a recommended set up in Netlify for custom domain names.
+
+2. 
+
+3. Advanced troubleshooting
+
+4. HSTS preload
+
+
+5. Create a certificate and manually have it set up to the website. 
+
+Expectation:
+
+1. When the user searches for the domain name 'gngpressurewash.com' in their browser they will be redirected to 'www.gngpressurewash.com'. 
+
+2. SSL/TSL set up will enable the user to securely browse the site.
+
+
+
+### OBSERVATION: 
+
+![2023-09-02_14-11-41_ssl_error](https://github.com/chapman91/G-G-Website/assets/128452583/1349872b-069f-4b7e-8092-bb512638449c)
+
+![2023-09-03_11-31-05_error_not_secure](https://github.com/chapman91/G-G-Website/assets/128452583/81471852-7a1d-444d-b670-61f6e2b1911d)
+
+
+
+
+
+Terms:
+Apex domain 
+Primary domain 
+
+
+
+
+
