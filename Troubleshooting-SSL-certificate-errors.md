@@ -1,5 +1,3 @@
-
-![2023-09-03_11-41-14_DNS_verification_failed](https://github.com/chapman91/G-G-Website/assets/128452583/776b6b6b-4fba-4035-97d6-6a962ca8ab73)
 ### BACKGROUND INFORMATION:
 
 Netlify is a free static website hosting service that uses Let's Encrypt, that is a popular Certificate Authority (CA) that provides free SSL/TLS certificates. Let's Encrypt automatically provision and renew SSL certificates for custom domains.
@@ -53,6 +51,7 @@ Expectation:
 
 ![2023-09-03_11-31-05_error_not_secure](https://github.com/chapman91/G-G-Website/assets/128452583/81471852-7a1d-444d-b670-61f6e2b1911d)
 
+![2023-09-03_11-41-14_DNS_verification_failed](https://github.com/chapman91/G-G-Website/assets/128452583/776b6b6b-4fba-4035-97d6-6a962ca8ab73)
 
 
 
