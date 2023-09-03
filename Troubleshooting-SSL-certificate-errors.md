@@ -47,7 +47,7 @@ Expectation:
 
 ### OBSERVATION:
  
-Title: SSL/TLS CERTIFICATE FAILED
+### Title: SSL/TLS CERTIFICATE FAILED
 
 ![2023-09-02_14-11-41_ssl_error](https://github.com/chapman91/G-G-Website/assets/128452583/1349872b-069f-4b7e-8092-bb512638449c)
 
