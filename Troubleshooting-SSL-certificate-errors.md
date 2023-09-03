@@ -53,13 +53,13 @@ Expectation:
 
 Nelfify shows that they were not able to create and configure a certificate to the website. This is a warning that secure connection on the website is not enabled. 
 
-Title: WEBSITE ACCESS NOT SECURED
+**Title: WEBSITE ACCESS NOT SECURED**
 
 ![2023-09-03_11-31-05_error_not_secure](https://github.com/chapman91/G-G-Website/assets/128452583/81471852-7a1d-444d-b670-61f6e2b1911d)
 
 At the website access point a warning is prompted to the user that the website does not have a valid certificate is urged to exercise caution because they can be hacked. 
 
-Title: DNS VERIFICATION FAILED
+**Title: DNS VERIFICATION FAILED**
 
 ![2023-09-03_11-41-14_DNS_verification_failed](https://github.com/chapman91/G-G-Website/assets/128452583/30c3cd85-c03d-4463-ac59-1ac2795f5c7c)
 
