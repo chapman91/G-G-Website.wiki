@@ -53,7 +53,9 @@ Expectation:
 
 ![2023-09-03_11-31-05_error_not_secure](https://github.com/chapman91/G-G-Website/assets/128452583/33db0196-9d0e-434b-917d-7e8127261b01)
 
-![2023-09-03_12-15-33_DNS_verification_failed](https://github.com/chapman91/G-G-Website/assets/128452583/e4cb8f87-2744-4f31-a1f8-18a6edfa0bc7)
+![2023-09-03_12-33-25_DNS_configuration](https://github.com/chapman91/G-G-Website/assets/128452583/f3e45cd9-8aed-4ae1-9c0a-d1083fc4e070)
+![2023-09-03_12-33-25_DNS_configuration](https://github.com/chapman91/G-G-Website/assets/128452583/588b2bf6-e4bf-4afd-b4d6-fb993080dc83)
+
 
 
 
