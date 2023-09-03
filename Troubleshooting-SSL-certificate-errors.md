@@ -51,7 +51,7 @@ Title: SSL/TLS CERTIFICATE FAILED
 
 ![2023-09-02_14-11-41_ssl_error](https://github.com/chapman91/G-G-Website/assets/128452583/1349872b-069f-4b7e-8092-bb512638449c)
 
-
+Nelfify shows that they were not able to create and configure a certificate to the website. This is a warning that secure connection on the website is not enabled. 
 
 ![2023-09-03_11-31-05_error_not_secure](https://github.com/chapman91/G-G-Website/assets/128452583/81471852-7a1d-444d-b670-61f6e2b1911d)
 
